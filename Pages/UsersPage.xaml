@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaveDataApp.Pages.UsersPage"
+             Title="Users">
+
+    <Grid RowDefinitions="Auto,*" Padding="16" RowSpacing="12">
+        <Button Text="Add user" Clicked="OnAddClicked" />
+
+        <CollectionView Grid.Row="1" ItemsSource="{Binding Users}">
+            <CollectionView.EmptyView>
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="No users yet." FontAttributes="Bold"/>
+                    <Label Text="Click 'Add user' to create one (stored in SQLite)." />
+                </VerticalStackLayout>
+            </CollectionView.EmptyView>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid ColumnDefinitions="*,Auto,Auto" Padding="8">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Name}" FontAttributes="Bold" />
+                            <Label Text="{Binding CreatedAt}" FontSize="12" Opacity="0.7" />
+                        </VerticalStackLayout>
+
+                        <Button Grid.Column="1" Text="Edit" Clicked="OnEditClicked" />
+                        <Button Grid.Column="2" Text="Delete" Clicked="OnDeleteClicked" />
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+
+</ContentPage>
+

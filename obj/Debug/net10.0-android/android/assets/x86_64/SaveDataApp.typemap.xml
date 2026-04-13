@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="SaveDataApp" mvid="a4d4685132be450a86490cf842af89a7">
+  <java-to-managed>
+    <entry java-name="crc647171c38d95ec60b3/MainActivity" managed-name="SaveDataApp.MainActivity, SaveDataApp" managed-type-token-id="33554441" />
+    <entry java-name="crc647171c38d95ec60b3/MainApplication" managed-name="SaveDataApp.MainApplication, SaveDataApp" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc647171c38d95ec60b3/MainActivity" managed-name="SaveDataApp.MainActivity, SaveDataApp" managed-type-token-id="33554441" />
+    <entry java-name="crc647171c38d95ec60b3/MainApplication" managed-name="SaveDataApp.MainApplication, SaveDataApp" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>

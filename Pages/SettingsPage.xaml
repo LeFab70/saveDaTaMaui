@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaveDataApp.Pages.SettingsPage"
+             Title="Settings">
+
+    <VerticalStackLayout Padding="16" Spacing="12">
+        <Label Text="Language (Preferences, non secure)" FontAttributes="Bold"/>
+
+        <Picker x:Name="LanguagePicker" Title="Choose language" />
+
+        <Button Text="Save language" Clicked="OnSaveClicked" />
+
+        <Label x:Name="CurrentLabel" FontSize="12" Opacity="0.7" />
+    </VerticalStackLayout>
+
+</ContentPage>
+

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaveDataApp.Pages.UserEditPage"
+             Title="Edit user">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+
+            <Label Text="Name (SQLite, non secure)" FontAttributes="Bold"/>
+            <Entry x:Name="NameEntry" Placeholder="Name" />
+
+            <Label Text="Password (SecureStorage, secure)" FontAttributes="Bold" Margin="0,12,0,0"/>
+            <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True" />
+            <HorizontalStackLayout Spacing="8">
+                <Button Text="Load saved password" Clicked="OnLoadPasswordClicked" />
+                <Button Text="Clear saved password" Clicked="OnClearPasswordClicked" />
+            </HorizontalStackLayout>
+
+            <Button Text="Save" Clicked="OnSaveClicked" Margin="0,12,0,0"/>
+
+            <Label x:Name="InfoLabel" FontSize="12" Opacity="0.7" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
+

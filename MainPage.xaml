@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaveDataApp.MainPage"
+             Title="Home">
+
+    <VerticalStackLayout Padding="16"
+            Spacing="12">
+        <Label Text="Démo Sauvegarde de Données"
+                FontSize="22"
+                FontAttributes="Bold"/>
+        <Label Text="Utilisez les onglets ci-dessous pour tester :"
+                Opacity="0.7"/>
+        <Label Text="- Utilisateurs : CRUD SQLite + mot de passe dans SecureStorage"/>
+        <Label Text="- Paramètres : langue dans Preferences (non sécurisé)"/>
+    </VerticalStackLayout>
+
+</ContentPage>
